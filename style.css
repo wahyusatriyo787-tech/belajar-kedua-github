@@ -17,9 +17,20 @@ body {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
 }
 
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: bold;
+  color: #064e3b;
+  background: #34d399;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
 h1 {
   margin-top: 0;
-  color: #38bdf8;
+  color: #2dd4bf;
 }
 
 ul {
@@ -27,5 +38,20 @@ ul {
 }
 
 a {
-  color: #7dd3fc;
+  color: #5eead4;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 16px;
+  background: #14b8a6;
+  color: #042f2e;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.btn:hover {
+  background: #2dd4bf;
 }
